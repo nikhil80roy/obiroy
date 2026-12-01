@@ -260,6 +260,8 @@ https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/index.m3u8
 http://103.102.27.173:84/channel-24/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/J7Z5pbPX/images.jpg"group-title="Bangla BD" group-title="",Channel 24 backup 4
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel24-sg-e8e.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/J7Z5pbPX/images.jpg"group-title="Bangla BD" group-title="",Channel 24 backup 5
+http://premiumtvs.space/live/YqXTywueEV/damp2purchase/391.ts
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/TPRhChXp/images.png"group-title="Bangla BD" group-title="",Star news HD
 http://103.102.27.173:84/CHANNEL-9-HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/qvY6Mpfd/images.png"group-title="Bangla BD" group-title="",Channel 1 4K
@@ -663,6 +665,8 @@ https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/X7YF9B9D/images.jpg"group-title="Indian Bangla" group-title="",ZEE BANGLA CINEMA HD 
 https://media.amarnet.net/Zee_Bangla_Cinema/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/X7p5228V/images.jpg"group-title="Indian Bangla" group-title="",Sun Bangla Backup 
+http://27.124.71.27/Sun_Bangla/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/X7p5228V/images.jpg"group-title="Indian Bangla" group-title="",Sun Bangla Backup 3
 http://27.124.71.27/Sun_Bangla/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/X7p5228V/images.jpg"group-title="Indian Bangla" group-title="",Sun Bangla
 http://103.102.27.173:84/SUN-BANGLA-HD/index.m3u8
