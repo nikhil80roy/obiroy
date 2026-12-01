@@ -62,6 +62,8 @@ https://nkafmbewiff.gpcdn.net/tile_5/master.m3u8
 https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision HD
 https://tvsen5.aynaott.com/banglavision/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision Backup 4
+https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision Backup
 http://103.102.27.173:84/Bangla-Vision/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/sgCKd0Zz/images.png"group-title="Bangla BD" group-title="",Bangla Vision Backup 3
@@ -1420,5 +1422,7 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:dhoom.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/YStSzrTR/images.jpg"group-title="Music Channel"group-title="",Dhoom Music Backup
 https://fta.ektv.in/live/378/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HWM8TVpb/Screenshot-2026-08-03-093525.jpg"group-title="Music Channel"group-title="",Bangla Beats
-https://live20.bozztv.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8
+https://183.giatvcdn.com/giatvplayout7/giatv-209587/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/HWM8TVpb/Screenshot-2026-08-03-093525.jpg"group-title="Music Channel"group-title="",Bangla Beats Backup
+https://playout.vidiyo.com/api/v1/streams/d2bdcf50874a2edd4c78a1d0b9da43c28eabf7bac3928ea3e5eab39eb695ecb8/master.m3u8
 
